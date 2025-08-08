@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asistproductivity | Tu Asistente de Productividad</title>
+    <link rel="icon" href="/logo.png" type="image/png" />
+    <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Inter', system-ui, sans-serif;
+        background: linear-gradient(120deg,#f6f9fd 0%, #e9f0fa 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .landing-logo {
+        width: 100px;
+        height: 100px;
+        margin: 0 auto 1em auto;
+        display: block;
+        filter: drop-shadow(0 8px 24px #4788ff26);
+      }
+      .landing-title {
+        text-align: center;
+        font-size: 2.5em;
+        font-weight: 900;
+        color: #2563eb;
+        margin-bottom: 0.2em;
+        letter-spacing: 1px;
+      }
+      .landing-desc {
+        max-width: 440px;
+        text-align: center;
+        color: #426185;
+        font-size: 1.15em;
+        margin: 0 auto 2em auto;
+        font-weight: 500;
+        line-height: 1.4;
+      }
+      .landing-btn {
+        background: #4788ff;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.1em;
+        border: none;
+        border-radius: 10px;
+        padding: 0.95em 2.3em;
+        box-shadow: 0 3px 20px #2563eb22;
+        cursor: pointer;
+        transition: background 0.18s, box-shadow 0.13s;
+        letter-spacing: 1px;
+        margin-top: 1.2em;
+      }
+      .landing-btn:hover {
+        background: #2563eb;
+        box-shadow: 0 8px 30px #4788ff28;
+      }
+      @media (max-width: 600px) {
+        .landing-title { font-size: 1.4em; }
+        .landing-desc { font-size: 0.97em; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- LOGO PNG: pon el archivo "logo.png" dentro de /public -->
+    <img src="/logo.png" alt="Logo Asistproductivity" class="landing-logo" />
+    <div class="landing-title">Asistproductivity</div>
+    <div class="landing-desc">
+      Organiza tus tareas, enfócate en lo importante y maximiza tu productividad.<br>
+      Bloquea distracciones, mide tu progreso y convierte cada día en un avance real.<br>
+      Tu asistente Pomodoro &nbsp;|&nbsp; Productividad académica moderna.
+    </div>
+    <button class="landing-btn" onclick="window.location.href = '/';">Iniciar sesión</button>
+  </body>
+</html>
